@@ -59,5 +59,3 @@ jmeter -n -t performance/second-hand-load-test.jmx -l performance/result.jtl -e 
 - 把白盒用例从"打印输出"升级为带断言的真实单元测试（Mockito 打桩 Mapper + 调用 Service 方法 + JaCoCo 覆盖率）
 
 ---
-
-内容由 AI 生成
