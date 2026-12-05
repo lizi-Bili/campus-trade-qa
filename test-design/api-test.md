@@ -35,5 +35,3 @@ POST http://localhost:8081/message/send?user_Id=14
 - 对越权访问（如查询他人留言）补充鉴权断言，对应缺陷 #7
 
 ---
-
-内容由 AI 生成
